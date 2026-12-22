@@ -1,0 +1,287 @@
+
+/* COLORES GENERALES */
+:root {
+    --amarillo: #f3e6ae;
+    --amarillo-claro: #faf2d5;
+    --crema: #fff9e9;
+    --cafe: #756044;
+    --verde: #87916a;
+    --dorado: #b79a50;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--crema);
+    color: var(--cafe);
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+/* PORTADA */
+
+/* PORTADA CON FOTOGRAFÍA PERSONAL */
+
+.portada {
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(40, 35, 25, 0.35),
+            rgba(40, 35, 25, 0.45)
+        ),
+        url("imagenes/portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+    padding: 30px;
+
+    color: #fff9e9;
+}
+
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--cafe);
+    background: var(--amarillo);
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* SECCIONES */
+.seccion {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.seccion-clara {
+    background-color: var(--amarillo-claro);
+}
+
+.etiqueta {
+    color: var(--dorado);
+    margin-bottom: 20px;
+}
+
+.seccion h2, .despedida h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.texto {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* CARTA */
+.carta {
+    max-width: 650px;
+    margin: 30px auto 0;
+    padding: 35px;
+    background: #fffdf4;
+    border: 1px solid #e8d9a9;
+    box-shadow: 5px 5px 15px #b8a77b30;
+    font-style: italic;
+}
+
+/* GALERÍA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.foto {
+    background: #fffdf4;
+    padding: 12px;
+    box-shadow: 3px 4px 12px #75604425;
+    transition: 0.3s;
+}
+
+.foto:hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+
+.foto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.foto p {
+    padding: 10px;
+    font-style: italic;
+}
+
+/* BOTONES SECRETOS */
+.secretos {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 35px;
+}
+
+.boton-secreto {
+    border: 1px solid var(--dorado);
+    background: transparent;
+    color: var(--dorado);
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-secreto:hover {
+    background: var(--amarillo);
+    transform: rotate(20deg) scale(1.1);
+}
+
+.mensaje-secreto {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    font-style: italic;
+    min-height: 60px;
+}
+
+/* DESPEDIDA */
+.despedida {
+    padding: 100px 20px;
+    text-align: center;
+    background: #e9dfb9;
+}
+
+.estrella {
+    display: block;
+    font-size: 55px;
+    margin-top: 20px;
+    color: var(--dorado);
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #756044;
+    color: var(--amarillo-claro);
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    .seccion {
+        padding: 65px 7%;
+    }
+
+    .seccion h2, .despedida h2 {
+        font-size: 30px;
+    }
+
+    .foto img {
+        height: 280px;
+    }
+}
+.foto {
+    cursor: pointer;
+}
+
+.foto:active {
+    transform: scale(0.97);
+}
+
+.mensaje-secreto {
+    transition: 0.3s;
+    color: var(--cafe);
+    font-size: 17px;
+}
+
+
+/* BOTÓN DE LA CARTA */
+
+.boton-carta {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+
+    background-color: #f3e6ae;
+    color: #756044;
+
+    border: 1px solid #b79a50;
+    border-radius: 35px;
+
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+
+    box-shadow: 3px 5px 12px #75604425;
+
+    transition: 0.3s;
+}
+
+.boton-carta:hover {
+    background-color: #fff9e9;
+    transform: translateY(-5px);
+    box-shadow: 4px 8px 15px #75604435;
+}
+
+/* FOTOGRAFÍA ESPECIAL */
+
+.foto-especial {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+.foto-especial img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.texto-foto {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(65, 52, 35, 0.25);
+
+    color: #fff9e9;
+    text-align: center;
+    padding: 20px;
+
+    font-size: 25px;
+    font-style: italic;
+}
