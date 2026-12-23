@@ -285,3 +285,106 @@ footer {
     font-size: 25px;
     font-style: italic;
 }
+
+/* =================================
+   ADAPTACIÓN PARA CELULARES
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* PORTADA */
+    .portada {
+        min-height: 100svh;
+        padding: 20px;
+        background-position: center;
+    }
+
+    .contenido-portada {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .contenido-portada h1 {
+        font-size: 2.2rem;
+        overflow-wrap: anywhere;
+    }
+
+    .subtitulo {
+        font-size: 13px;
+    }
+
+    .frase-portada {
+        font-size: 15px;
+    }
+
+    /* SECCIONES */
+    section {
+        padding: 35px 18px;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    /* GALERÍA */
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .foto {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .foto img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    /* FOTOGRAFÍAS ESPECIALES */
+    .foto-especial {
+        min-height: 350px;
+        height: auto;
+    }
+
+    .foto-especial img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+    }
+
+    .texto-foto {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    /* CARTA Y DESPEDIDA */
+    .carta {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .despedida {
+        padding: 40px 18px;
+        text-align: center;
+    }
+
+    .boton,
+    .boton-carta {
+        max-width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
